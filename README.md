@@ -6,7 +6,6 @@
 * Enables **clear communication** between stakeholders (engineers, analysts, executives)
 * Prevents confusion and **improves data quality**
 * Avoids creating “data swamps” with unstructured or inaccurate data
-* Supports **decision-making** and **AI/ML** applications
 
 ---
 
